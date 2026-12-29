@@ -1,8 +1,12 @@
 <h1 align="center">Hi, I'm Phanitha Sree</h1>
 
 <p align="center">
-  <b>MERN stack developer with 3 years building production-ready, scalable enterprise applications</b><br>
-  Python · FastAPI · Django · React · JavaScript · Next.js · NestJS · LangGraph · LangChain<br>
+  <b>React and MERN stack developer with 3 years building enterprise applications,<br>now building AI agents and RAG apps</b>
+</p>
+
+<p align="center">
+  <b>Full stack:</b> React · JavaScript · Next.js · Node.js · Express · NestJS · Django · MongoDB<br>
+  <b>AI:</b> Python · FastAPI · LangGraph · LangChain · RAG<br>
   Hyderabad, India
 </p>
 
@@ -46,6 +50,8 @@ An agent that takes a bug from Azure DevOps, investigates it, writes a failing t
 
 **Backend**
 
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
