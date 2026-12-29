@@ -23,7 +23,13 @@
 
 At Capgemini, I work on the front-of-house point-of-sale app for a restaurant group, live in 900+ restaurants. My work covers new features, production fixes, performance, receipt printing over WebSockets, and extending the app to iPad.
 
-Outside work, I build AI applications whose answers can be checked.
+My team has also brought AI agents into how we build and maintain it:
+
+- **Bug fixing:** custom GitHub Copilot agents clarify and triage bugs, find the root cause and help us fix the code.
+- **Code review:** automatic AI reviews on pull requests in Azure DevOps.
+- **Our own agents and tools:** a log analyser, a Sonar orchestrator for code quality, and an agent that summarises pull requests.
+
+I also build my own AI applications, like the two below.
 
 ### Featured project: NyayaLens
 
