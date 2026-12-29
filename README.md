@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://nyayalens-kqwy.onrender.com"><img alt="NyayaLens live demo" src="https://img.shields.io/badge/NyayaLens-Live_demo-2563EB?style=for-the-badge"></a>
   <a href="https://github.com/PhanithaSree/NyayaLens"><img alt="NyayaLens source code" src="https://img.shields.io/badge/NyayaLens-Source_code-24292F?style=for-the-badge&logo=github"></a>
+  <a href="https://www.linkedin.com/in/phanitha-sree"><img alt="Phanitha Sree on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"></a>
 </p>
 
 ---
