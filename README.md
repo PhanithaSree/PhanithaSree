@@ -1,7 +1,8 @@
 <h1 align="center">Hi, I'm Phanitha Sree</h1>
 
 <p align="center">
-  <b>React and MERN stack developer with 3 years building enterprise applications,<br>now building AI agents and RAG apps</b>
+  <b>React at the front, AI at the core, engineered end to end.</b><br>
+  Full-stack developer (React, MERN) · AI agents and RAG · 3 years in enterprise software
 </p>
 
 <p align="center">
