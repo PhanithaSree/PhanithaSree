@@ -1,0 +1,68 @@
+<h1 align="center">Hi, I'm Phanitha Sree</h1>
+
+<p align="center">
+  <b>React developer building AI agents and RAG applications</b><br>
+  Hyderabad, India
+</p>
+
+<p align="center">
+  <a href="https://nyayalens-kqwy.onrender.com"><img alt="NyayaLens live demo" src="https://img.shields.io/badge/NyayaLens-Live_demo-2563EB?style=for-the-badge"></a>
+  <a href="https://github.com/PhanithaSree/NyayaLens"><img alt="NyayaLens source code" src="https://img.shields.io/badge/NyayaLens-Source_code-24292F?style=for-the-badge&logo=github"></a>
+</p>
+
+---
+
+### About me
+
+At Capgemini, I work on the front-of-house point-of-sale app for a restaurant group, live in 900+ restaurants. My work covers new features, production fixes, performance, receipt printing over WebSockets, and extending the app to iPad.
+
+Outside work, I build AI applications whose answers can be checked.
+
+### Featured project: NyayaLens
+
+A research assistant that answers legal questions from 50 Supreme Court of India judgments.
+
+<a href="https://github.com/PhanithaSree/NyayaLens">
+  <img alt="A question going through NyayaLens, from the page to the checked answer" src="https://raw.githubusercontent.com/PhanithaSree/NyayaLens/main/docs/images/animation.gif" width="100%">
+</a>
+
+- **No invented quotes:** the AI only picks a sentence, and code inserts the court's stored words.
+- **Measured:** on a 20-question test set, points passing the code checks rose from 64% to 97% after this change and other fixes.
+- **Built with:** Python, FastAPI, LangGraph, SQLite and React.
+
+### Currently building: Digi Worker
+
+An agent that takes a bug from Azure DevOps, investigates it, writes a failing test, fixes the code and raises a pull request. A human reviews and merges. Built with Python, LangGraph and GitHub Copilot CLI.
+
+### Tech stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**AI**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
+![LLM evaluation](https://img.shields.io/badge/LLM_evaluation-6D28D9?style=flat-square)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
+
+### Certifications
+
+- Claude Certified Architect: Foundations
+- Claude Certified Developer: Foundations
+- Microsoft Azure AI Fundamentals
+- Microsoft Azure Fundamentals
